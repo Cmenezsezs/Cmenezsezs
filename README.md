@@ -30,7 +30,7 @@ Machine Learning (Supervisionado e Não Supervisionado) · Séries Temporais e F
 
 **Em aprofundamento**
 
-  Engenharia de Software · Modelos de Fundação
+  Engenharia de ML · Modelos de Fundação
 
 ## Projetos
 
