@@ -24,13 +24,12 @@ No dia a dia, trabalho com Python e seu ecossistema científico (NumPy, SciPy, P
 ## Stack e ferramentas
 
 **Uso no dia a dia**
-Python · SQL · Excel · NumPy · SciPy · Pandas · Scikit-learn · Statsmodels · Matplotlib · Seaborn · Arch · pyGAM
-
+Python · SQL · NumPy · SciPy · Pandas · Scikit-learn · Statsmodels · Matplotlib · Seaborn · Pytorch
 **Modelagem e Ciência de Dados**
-Machine Learning (Supervisionado e Não Supervisionado) · Séries Temporais e Forecasting · ARCH/GARCH · Backtesting e Stress Testing · Inferência Estatística · Detecção de Fraudes
+Machine Learning (Supervisionado e Não Supervisionado) · Séries Temporais e Forecasting · ARCH/GARCH · Backtesting e Stress Testing · Inferência Estatística · Detecção de anomalias
 
 **Em aprofundamento**
-Modelos de Fundação de IA· Engenharia de Software
+Engenharia de Software · Modelos de Fundação
 
 ## Projetos
 
