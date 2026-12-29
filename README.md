@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://linktr.ee/clemerson.menezes"><img src="https://img.shields.io/badge/Portf%C3%B3lio%20%2F%20Links-BFDFFF?style=for-the-badge&logoColor=1E3A5F" alt="Portfólio"></a>
-  <a href="SEU_LINK_DO_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-BFDFFF?style=for-the-badge&logo=linkedin&logoColor=1E3A5F" alt="LinkedIn"></a>
+  <a href="http://www.linkedin.com/in/clemersonmenezes"><img src="https://img.shields.io/badge/LinkedIn-BFDFFF?style=for-the-badge&logo=linkedin&logoColor=1E3A5F" alt="LinkedIn"></a>
   <a href="http://lattes.cnpq.br/3729590391967482"><img src="https://img.shields.io/badge/Curr%C3%ADculo%20Lattes-BFDFFF?style=for-the-badge&logoColor=1E3A5F" alt="Lattes"></a>
 </p>
 
