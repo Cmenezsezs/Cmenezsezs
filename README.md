@@ -19,7 +19,7 @@ Sou matemático com Mestrado em Matemática e doutorando em Ciência da Computa�
 
 Tenho cerca de cinco anos de experiência em pesquisa aplicada e ciência de dados, atuando com modelagem preditiva, modelagem estatística, detecção de anomalias e monitoramento de modelos em produção.
 
-No dia a dia, trabalho com Python e seu ecossistema científico (NumPy, SciPy, Pandas, Scikit-learn, Statsmodels), além de possuir base em PyTorch. Meus principais interesses profissionais e de pesquisa envolvem validação e confiabilidade de modelos, detecção de fraudes e identificação precoce de degradação de desempenho em sistemas preditivos.
+No dia a dia, trabalho com Python e seu ecossistema científico (NumPy, SciPy, Pandas, Scikit-learn, Statsmodels), além de possuir base em PyTorch. Meus principais interesses profissionais e de pesquisa envolvem validação e confiabilidade de modelos, detecção de anomalias e identificação precoce de degradação de desempenho em modelos preditivos de ML.
 
 ## Stack e ferramentas
 
