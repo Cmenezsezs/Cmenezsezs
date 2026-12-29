@@ -37,8 +37,8 @@ Modelos de Fundação de IA· Engenharia de Software
 > Os principais repositórios estão fixados no topo do perfil. Cada projeto conta com um README detalhando o problema, a metodologia aplicada e como executar.
 
 - **[Otimização de Modelos de Machine Learning](https://github.com/Cmenezsezs/OptimizationML)**· `Python` `Scikit-learn` 
-- **[Nome do Projeto 2](https://github.com/Cmenezsezs/risco-liquidez-previsao-stress-test)**: [Risco de Liquidez: Previsão de Fluxo de Caixa, Volatilidade e Stress Testing] · `Python` `forecasting` `Scikit-learn` `stress-test` `Garch`
-- **[Nome do Projeto 3](https://github.com/Cmenezsezs/credit-default-model-risk)**: [Credit Default: Análise de Risco de Modelo (Logistic Regression vs. XGBoost)] · `Python` `Machine Learning` `Logistic Regression` `XGBoost` `Model-risk`
+- **[Risco de Liquidez: Previsão de Fluxo de Caixa, Volatilidade e Stress Testing](https://github.com/Cmenezsezs/risco-liquidez-previsao-stress-test)**· `Python` `forecasting` `Scikit-learn` `stress-test` `Garch`
+- **[Credit Default: Análise de Risco de Modelo (Logistic Regression vs. XGBoost)](https://github.com/Cmenezsezs/credit-default-model-risk)**· `Python` `Machine Learning` `Logistic Regression` `XGBoost` `Model-risk`
 
 ## Experiência
 
