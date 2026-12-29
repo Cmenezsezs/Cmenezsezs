@@ -77,9 +77,10 @@ Resultado Principal: Desenvolvimento de um modelo de classificação binária co
 | Certificado | Instituição |
 | --- | --- |
 | Supervised Machine Learning: Regression and Classification | DeepLearning.AI |
+| Neural Networks | DeepLearning.AI |
 | Unsupervised Learning | DataCamp |
 | Introduction to Deep Learning with PyTorch | DataCamp |
-| Intermediate Python and Introduction to Computer Science with Python (Part 2) | USP |
+| Intermediate Python and Introduction to Computer Science with Python | USP |
 | AI Model Risk Management | Coursera |
 | Introduction to Credit Risk Management | FGV |
 | Portfolio and Financial Risk Management | ANBIMA |
