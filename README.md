@@ -29,7 +29,8 @@ Python · SQL · NumPy · SciPy · Pandas · Scikit-learn · Statsmodels · Matp
 Machine Learning (Supervisionado e Não Supervisionado) · Séries Temporais e Forecasting · ARCH/GARCH · Backtesting e Stress Testing · Inferência Estatística · Detecção de anomalias
 
 **Em aprofundamento**
-Engenharia de Software · Modelos de Fundação
+
+  Engenharia de Software · Modelos de Fundação
 
 ## Projetos
 
