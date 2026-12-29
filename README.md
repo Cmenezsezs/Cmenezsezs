@@ -51,7 +51,23 @@ Modelos de Fundação de IA· Engenharia de Software
 - **Instituto Nacional de Inteligência Artificial (IAIA)** · Recife, PE · out. 2023 a jul. 2025
   - **Pesquisador em Machine Learning**
 
-  Pesquisa, desenvolvimento e implementação de variantes de Modelos Aditivos Generalizados (GAMs) para dados simbólicos estruturados, aplicando funções *spline* para capturar relações não lineares preservando a interpretabilidade, além de experimentos comparativos e testes de hipóteses.
+Desenvolvimento de pipeline completo de otimização de modelos de Machine Learning, aplicando técnicas avançadas de engenharia de features, tuning de hiperparâmetros e ensemble learning. O objetivo é maximizar a performance preditiva através de metodologias sistemáticas e cientificamente fundamentadas.
+
+Resultado Principal: Desenvolvimento de um modelo de classificação binária com AUC-ROC de 0.9378 e accuracy de 88.1%, demonstrando técnicas profissionais de otimização aplicáveis a problemas reais de produção.
+
+Stack Principal: Python 3.12
+
+ -scikit-learn 1.5+ - Machine Learning
+ - NumPy - Computação numérica
+- Pandas - Manipulação de dados
+
+Algoritmos Implementados
+
+-Random Forest Classifier
+-Gradient Boosting Classifier
+-SelectKBest (Feature Selection)
+-Grid Search CV
+-Ensemble Learning (Blending)
 
 - **SECTIES-PB** · João Pessoa, PB · mai. 2024 a dez. 2024
   - **Analista de Dados – Modelagem Preditiva**
