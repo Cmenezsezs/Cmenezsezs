@@ -55,20 +55,6 @@ Desenvolvimento de pipeline completo de otimização de modelos de Machine Learn
 
 Resultado Principal: Desenvolvimento de um modelo de classificação binária com AUC-ROC de 0.9378 e accuracy de 88.1%, demonstrando técnicas profissionais de otimização aplicáveis a problemas reais de produção.
 
-Stack Principal: Python 3.12
-
- -scikit-learn 1.5+ - Machine Learning
- - NumPy - Computação numérica
-- Pandas - Manipulação de dados
-
-Algoritmos Implementados
-
--Random Forest Classifier
--Gradient Boosting Classifier
--SelectKBest (Feature Selection)
--Grid Search CV
--Ensemble Learning (Blending)
-
 - **SECTIES-PB** · João Pessoa, PB · mai. 2024 a dez. 2024
   - **Analista de Dados – Modelagem Preditiva**
 
