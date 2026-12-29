@@ -35,7 +35,7 @@ Modelos de Fundação de IA· Engenharia de Software
 ## Projetos
 
 > Os principais repositórios estão fixados no topo do perfil. Cada projeto conta com um README detalhando o problema, a metodologia aplicada e como executar.
-- **[Lei de Benford aplicada aos desembolsos do BNDES]([https://github.com/Cmenezsezs/OptimizationML](https://github.com/Cmenezsezs/Anomalias_BNDES))**· `Python` `Scikit-learn` `statistic` `Benforde Law` `Fraud-detection` `anomaly-detection`
+- **[Lei de Benford aplicada aos desembolsos do BNDES](https://github.com/Cmenezsezs/Anomalias_BNDES)**· `Python` `Scikit-learn` `statistic` `Benforde Law` `Fraud-detection` `anomaly-detection`
 - **[Otimização de Modelos de Machine Learning](https://github.com/Cmenezsezs/OptimizationML)**· `Python` `Scikit-learn` 
 - **[Risco de Liquidez: Previsão de Fluxo de Caixa, Volatilidade e Stress Testing](https://github.com/Cmenezsezs/risco-liquidez-previsao-stress-test)**· `Python` `forecasting` `Scikit-learn` `stress-test` `Garch`
 - **[Credit Default: Análise de Risco de Modelo (Logistic Regression vs. XGBoost)](https://github.com/Cmenezsezs/credit-default-model-risk)**· `Python` `Machine Learning` `Logistic Regression` `XGBoost` `Model-risk`
