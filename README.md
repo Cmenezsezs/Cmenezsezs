@@ -77,7 +77,7 @@ Resultado Principal: Desenvolvimento de um modelo de classificação binária co
 | Certificado | Instituição |
 | --- | --- |
 | Supervised Machine Learning: Regression and Classification | DeepLearning.AI |
-| Neural Networks | DeepLearning.AI |
+| Deep Learning | DeepLearning.AI |
 | Unsupervised Learning | DataCamp |
 | Introduction to Deep Learning with PyTorch | DataCamp |
 | Intermediate Python and Introduction to Computer Science with Python | USP |
