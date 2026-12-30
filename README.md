@@ -15,11 +15,11 @@
 
 ## Sobre
 
-Sou matemático com Mestrado em Matemática e doutorando em Ciência da Computação, com foco de pesquisa em Machine Learning e no desenvolvimento de métodos de ML para previsão e detecção de fraudes e anomalias.
+Sou matemático com Mestrado em Matemática e doutorando em Ciência da Computação, com foco de pesquisa em machine learning.
 
-Tenho cerca de cinco anos de experiência em pesquisa aplicada e ciência de dados, atuando com modelagem preditiva, modelagem estatística, detecção de anomalias e monitoramento de modelos em produção.
+Tenho cerca de cinco anos de experiência em pesquisa aplicada e ciência de dados, atuando com modelagem preditiva, detecção de anomalias e monitoramento de modelos em produção.
 
-No dia a dia, trabalho com Python e seu ecossistema científico (NumPy, SciPy, Pandas, Scikit-learn, Statsmodels), além de possuir base em PyTorch. Meus principais interesses profissionais e de pesquisa envolvem validação e confiabilidade de modelos, detecção de anomalias e identificação precoce de degradação de desempenho em modelos preditivos de ML.
+No dia a dia, trabalho com Python e seu ecossistema científico (NumPy, SciPy, Pandas, Scikit-learn, Statsmodels), além de possuir base em PyTorch. Meus principais interesses profissionais e de pesquisa envolvem validação e confiabilidade de modelos e identificação precoce de degradação de desempenho em modelos preditivos de ML.
 
 ## Stack e ferramentas
 
