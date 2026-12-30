@@ -19,7 +19,7 @@ Sou matemático, mestre em Matemática e doutorando em Ciência da Computação 
 
 Tenho cerca de cinco anos de experiência em Ciência de Dados e pesquisa aplicada, com foco em modelagem preditiva, detecção de anomalias e desenvolvimento de modelos de Machine Learning. Ao longo dessa trajetória, desenvolvi uma visão integrada do ciclo de vida dos modelos, desde a análise exploratória e a engenharia de atributos até o treinamento, a otimização, a validação e o monitoramento em produção.
 
-**Atualmente, direciono minha trajetória profissional para a Engenharia de Machine Learning**, aprofundando meus conhecimentos em engenharia de software, construção de pipelines de dados e modelos, práticas de MLOps, implantação e observabilidade de sistemas inteligentes.
+**Atualmente, busco direcionar a minha trajetória profissional para uma atuação em Engenharia de Machine Learning**, aprofundando meus conhecimentos em engenharia de software, construção de pipelines de dados e modelos, práticas de MLOps, implantação e observabilidade de sistemas inteligentes.
 
 Trabalho com Python e seu ecossistema científico e de Machine Learning, incluindo NumPy, SciPy, Pandas, Scikit-learn, XGBoost e Statsmodels, além de possuir conhecimentos fundamentais em PyTorch.
 
