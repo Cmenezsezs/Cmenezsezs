@@ -15,11 +15,13 @@
 
 ## Sobre
 
-Sou matemático com Mestrado em Matemática e doutorando em Ciência da Computação, com foco de pesquisa em machine learning.
+Sou matemático, mestre em Matemática e doutorando em Ciência da Computação pela UFPE, com pesquisa na área de Machine Learning.
 
-Tenho cerca de cinco anos de experiência em pesquisa aplicada e ciência de dados, atuando com modelagem preditiva, detecção de anomalias e monitoramento de modelos em produção.
+Tenho cerca de cinco anos de experiência em Ciência de Dados e pesquisa aplicada, com foco em modelagem preditiva, detecção de anomalias e desenvolvimento de modelos de Machine Learning. Minha atuação abrange desde a análise exploratória de dados e engenharia de atributos até o treinamento, a otimização, a validação e o monitoramento de modelos em produção.
 
-No dia a dia, trabalho com Python e seu ecossistema científico (NumPy, SciPy, Pandas, Scikit-learn, Statsmodels), além de possuir base em PyTorch. Meus principais interesses profissionais e de pesquisa envolvem validação e confiabilidade de modelos e identificação precoce de degradação de desempenho em modelos preditivos de ML.
+Trabalho com Python e seu ecossistema científico e de Machine Learning, incluindo NumPy, SciPy, Pandas, Scikit-learn, XGBoost e Statsmodels, além de possuir conhecimentos fundamentais em PyTorch.
+
+Meus principais interesses profissionais e de pesquisa concentram-se na confiabilidade e na capacidade de generalização de modelos preditivos e na detecção precoce da degradação de desempenho de modelos de Machine Learning em produção.
 
 ## Stack e ferramentas
 
