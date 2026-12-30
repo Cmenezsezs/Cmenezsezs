@@ -1,7 +1,7 @@
 <h1 align="center">Clemerson Menezes</h1>
 
 <p align="center">
-  <strong>Data Scientist</strong> · Machine Learning · Modelagem Estatística · Detecção de Fraudes <br>
+  <strong>Data Scientist</strong> · Machine Learning · Modelagem Preditiva <br>
   Mestre em Matemática, Doutorando em Ciência da Computação (UFPE) e Bacharelando em Engenharia de Software.
 </p>
 
