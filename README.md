@@ -17,11 +17,15 @@
 
 Sou matemático, mestre em Matemática e doutorando em Ciência da Computação pela UFPE, com pesquisa na área de Machine Learning.
 
-Tenho cerca de cinco anos de experiência em Ciência de Dados e pesquisa aplicada, com foco em modelagem preditiva, detecção de anomalias e desenvolvimento de modelos de Machine Learning. Minha atuação abrange desde a análise exploratória de dados e engenharia de atributos até o treinamento, a otimização, a validação e o monitoramento de modelos em produção.
+Tenho cerca de cinco anos de experiência em Ciência de Dados e pesquisa aplicada, com foco em modelagem preditiva, detecção de anomalias e desenvolvimento de modelos de Machine Learning. Ao longo dessa trajetória, desenvolvi uma visão integrada do ciclo de vida dos modelos, desde a análise exploratória e a engenharia de atributos até o treinamento, a otimização, a validação e o monitoramento em produção.
+
+**Atualmente, direciono minha trajetória profissional para a Engenharia de Machine Learning**, aprofundando meus conhecimentos em engenharia de software, construção de pipelines de dados e modelos, práticas de MLOps, implantação e observabilidade de sistemas inteligentes.
 
 Trabalho com Python e seu ecossistema científico e de Machine Learning, incluindo NumPy, SciPy, Pandas, Scikit-learn, XGBoost e Statsmodels, além de possuir conhecimentos fundamentais em PyTorch.
 
-Meus principais interesses profissionais e de pesquisa concentram-se na confiabilidade e na capacidade de generalização de modelos preditivos e na detecção precoce da degradação de desempenho de modelos de Machine Learning em produção.
+Meus principais interesses profissionais e de pesquisa concentram-se na confiabilidade, robustez e capacidade de generalização de modelos preditivos, com especial interesse na detecção precoce da degradação de desempenho, em *data drift*, *concept drift* e em estratégias de monitoramento contínuo de modelos em produção.
+
+Meu objetivo é integrar o rigor matemático, a pesquisa científica e as boas práticas de engenharia de software para desenvolver sistemas de Machine Learning escaláveis, reprodutíveis, confiáveis e capazes de gerar valor sustentável para os negócios.
 
 ## Stack e ferramentas
 
