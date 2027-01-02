@@ -17,7 +17,7 @@
 
 Sou matemático, mestre em Matemática e doutorando em Ciência da Computação pela UFPE, com pesquisa na área de Machine Learning.
 
-Tenho cerca de cinco anos de experiência em Ciência de Dados e pesquisa aplicada, com foco em modelagem preditiva, detecção de anomalias e desenvolvimento de modelos de Machine Learning. Ao longo dessa trajetória, desenvolvi uma visão integrada do ciclo de vida dos modelos, desde a análise exploratória e a engenharia de atributos até o treinamento, a otimização, a validação e o monitoramento em produção.
+Tenho cerca de cinco anos de experiência em Ciência de Dados e pesquisa aplicada, com foco em desenvolvimento de modelos de Machine Learning para modelagem preditiva, modelagem de riscos e detecção de anomalias. Ao longo dessa trajetória, desenvolvi uma visão integrada do ciclo de vida dos modelos, desde a análise exploratória e a engenharia de atributos até o treinamento, a otimização, a validação e o monitoramento em produção.
 
 **Atualmente, busco direcionar a minha trajetória profissional para uma atuação em Engenharia de Machine Learning**, aprofundando meus conhecimentos em engenharia de software, construção de pipelines de dados e modelos, práticas de MLOps, implantação e observabilidade de sistemas inteligentes.
 
@@ -36,7 +36,7 @@ Machine Learning (Supervisionado e Não Supervisionado) · Séries Temporais e F
 
 **Em aprofundamento**
 
-  Engenharia de ML · Modelos de Fundação
+  Engenharia de Inteligência Artificial · Modelos de Fundação
 
 ## Projetos
 
